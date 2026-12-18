@@ -12,6 +12,112 @@
         <nav id="nav" class="navbar navbar-expand-lg navbar-light fixed-top">
             <div class="container">
                 <a class="navbar-brand" href="#home">Cody</a>
+                <button class="navbar-toggler" data-toggle="collapse" data-target="#links" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="links">
+                    <ul class="navbar-nav ml-auto align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#journey">Journey</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
             </div>
         </nav>
-    </body>   
+
+        <main>
+            <!-- hero with a picture of you. the greeting lie is set by script.js -->
+             <header id="home">
+                <div class="container pt-5">
+                    <div class="row align-items-end">
+                        <div class="col-lg-7 mb-5 pb-lg-5">
+                            <p id="greeting" class="label">Welcome to my portfolio</p>
+                            <h1 class="mb-4">I am Cody. I build games, apps and sites that fix <span class="h1">real problems</span></h1>
+                            <p class="lead mb-4">Student developer in Class 8. I started with Scratch blocks and now write JavaScript. Right now I am building a recipe page.</p>
+                            <a class="btn btn-primary mr-2 mb-2" href="#projects">See my work</a><a class="btn btn-outline-primary mb-2" href="#contact">Say hello</a>
+                        </div>
+                        <div class="col-lg-5">
+                            <img src="https://fastly.codingal.com/images/logos/logos-main/logo.svg" class="img-fluid" alt="Illustration of Cody, a smiling student with glasses and curly hair, in front of a purple shape">
+                        </div>
+                    </div>
+                </div>
+             </header>
+
+             <!-- about -->
+              <section id="about" class="py-5">
+                <div class="container">
+                    <div class="row rule pt-4">
+                        <div class="col-md-3 mb-3"><p class="label">About</p></div>
+                        <div class="col-md-9">
+                            <p class="big">I like turning small, annoying problems into working games, apps and websites. I started with Scratch, moved to App Inventor, then learned HTML and CSS and now I use JavaScript to make my pages react.</p>
+                            <p class="mt-4"><span class="label">fun fact</span><br>I am colour blind, so I always check my colours twice. My hair is messy because I never learned how to comb it.</p>
+                        </div>
+                    </div>
+                </div>
+              </section>
+
+              <!-- project cards. the filter buttons and the Details buttons -->
+               <section id="projects" class="py-5">
+                <div class="container">
+                    <div class="row rule pt-4">
+                        <div class="col-md-3 mb-3"><p class="label">Projects</p></div>
+                        <div class="col-md-9">
+                            <h2 class="mb-4">Things I have built</h2>
+                            <div class="row">
+                                <div class="col-md-6 mb-5 project scratch">
+                                    <img src="https://i.pinimg.com/736x/d6/f6/f7/d6f6f79faebdd5064f95c9092ab8d1ce.jpg" class="img-fluid mb-3" alt="Pacman game in Scratch: Pacman, pills and four ghosts, with the blocks that change the score and lives" loading="lazy">
+                                    <p class="label mb-1">Game &middot; Scratch</p>
+                                    <h5>Pacman</h5>
+                                    <p>Problem: I wanted a game I could play with my friends.<br><p></p> Fix: a Pacman maze where pills add to my scrore and four ghosts cost me lives.<br><p></p> Result: My whole class plays it.</p>
+                                </div>
+                                <div class="col-md-6 mb-5 project appinventor">
+                                <img src="mit app.png" class="img-fluid mb-3" alt="HealthyChoice app in MIT App Inventor: a Log In screen with username and password boxes and the blocks that check password" loading="lazy">
+                                <p class="label mb-1">App &middot; MIT App Inventor</p>
+                                <h5>HealthyChoice App</h5>
+                                <p>Problem: I wanted an app that knows who I am.<br><p></p> Fix: Sign Up and Log In screens that open my Home screen.<br><p></p> Result: Only the right password lets me in.</p>
+                                </div>
+                                <div class="col-md-6 mb-5 project web">
+                                    <img src="html.png" class="img-fluid mb-3" alt="" loading="lazy">
+                                    <p class="label mb-1">Page &middot; HTML, CSS, Bootstrap</p>
+                                    <h5>My Animal Safari</h5>
+                                    <p>Problem: My animal facts sat on one long page.<br><p></p> Fix: A slideshow of three habitats and a menu that followsme down the page.<br><p></p> Result: Freinds find each habitat in one tap.</p>
+                                    <button class="link-btn" data-toggle="modal" data-target="#modal" onclick="showDetails(this)" data-desc="Made with a Bootstarp carousel (slides, dot indicators and Previous and Next arrows) and a Scrollspy navbar that links to each habitat section by id.">Read more</button>
+                                </div>
+                                <div class="col-md-6 mb-5 project web">
+                                    <img src="js.png" class="img-fluid mb-3" alt="To-Do List app: A text book and Add button above a list of tasks, each with a Delete button" loading="lazy">
+                                    <p class="label mb-1">App &middot; HTML, JavaScript</p>
+                                    <h5>To-Do List App</h5>
+                                    <p>Problem: I forgot my homework tasks.<br><p></p> Fix: A list where I type, press Add and press Delete when it is done.<br><p></p> Result: I finish my list every evening.</p>
+                                    <button class="link-btn" data-toggle="modal" data-target="#modal" onclick="showDetails(this)" data-desc="Made with HTML and JavaScript. A form submit event adds the task, preventDefault stops the page reloading and a delete function removes the task from the list.">Read more</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+               </section>
+
+        </main>
+
+        <!-- footer -->
+         <footer class="py-4 text-center">&copy; <span id="year"></span> Cody. Built with HTML, CSS, Bootstrap and Javascript.</footer>
+
+         <!-- modal, filled by script.js -->
+          <div class="modal fade" id="modal" tabindex="-1" role="dialog" aria-labelledby="modalTitle" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered" role="document"><div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitle"></h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                </div>
+                <div class="modal-body">
+                    <img id="modalImg" class="img-fluid mb-3" alt="">
+                    <p id="modalDesc" class="mb-0"></p>
+                </div>
+            </div></div>
+          </div>
+
+          <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+          <script src=“https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js”></script>
+    </body>
+</html>       
